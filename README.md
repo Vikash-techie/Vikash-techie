@@ -11,7 +11,7 @@
 I'm a passionate software developer from India 🇮🇳  
 
 - 🎓 Graduated with B.Tech in Computer Science Engineering (2023) from Vellore Institute of Technology  
-- 💼 Currently working at **MakeMyTrip (MMT)**  
+- 💼 Currently working at **MakeMyTrip**  
 - 💡 Interests: Problem Solving, Data Science, and Mobile App Development  
 - ⚡ Interested in building scalable systems and continuously learning new technologies  
 
@@ -22,11 +22,16 @@ I'm a passionate software developer from India 🇮🇳
   <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" width="45" height="45"/>
   <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original.svg" width="45" height="45"/>
   <img src="https://github.com/devicons/devicon/blob/master/icons/django/django-plain-wordmark.svg" width="45" height="45"/>
+  <img src="https://github.com/devicons/devicon/blob/master/icons/flask/flask-original-wordmark.svg" width="45" height="45"/>
   <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-plain-wordmark.svg" width="45" height="45"/>
   <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-plain-wordmark.svg" width="45" height="45"/>
   <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" width="45" height="45"/>
   <img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original-wordmark.svg" width="45" height="45"/>
   <img src="https://github.com/devicons/devicon/blob/master/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="45" height="45"/>
+  <img src="https://github.com/devicons/devicon/blob/master/icons/apacheairflow/apacheairflow-original-wordmark.svg" width="45" height="45"/>
+  <img src="https://github.com/devicons/devicon/blob/master/icons/apachekafka/apachekafka-original-wordmark.svg" width="45" height="45"/>
+  <img src="https://github.com/devicons/devicon/blob/master/icons/apachespark/apachespark-original-wordmark.svg" width="45" height="45"/>
+  
 </div>
 
 ---
