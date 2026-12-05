@@ -1,60 +1,68 @@
-### Hello there, I'm Vikash 👋
+## Hi, I'm Vikash 👋
+
+I'm a backend developer and data engineer from India. I like building systems that move a lot of data reliably and turn it into something people can actually use.
+
+- 🔧 By day I build backend services and large-scale data pipelines for pricing systems in the travel industry
+- 🤖 These days I'm exploring GenAI agents: LangGraph, LLM tool use and skill-based agent design
+- 🧩 I enjoy problem solving: top 1% on Project Euler, and a HackerRank Hackfest gold medal
+- 🌐 Portfolio: [vikashsunil.netlify.app](https://vikashsunil.netlify.app/)
+- 📫 Reach me at vikashsunil01@gmail.com
 
 ---
 
-### 🧑‍💻 About Me  
-<div align="center">
-  <img src="https://media.giphy.com/media/jdPMeyv9rn0hZHh8n9/giphy.gif" width="320"/>
-  <img src="https://media.giphy.com/media/2vnId4IaAjIGZd2EWC/giphy.gif" width="320"/>
-</div>
+### 🛠 What I work with
 
-I'm a passionate software developer from India 🇮🇳  
+**Languages**
 
-- 🎓 Graduated with B.Tech in Computer Science Engineering (2023) from Vellore Institute of Technology  
-- 💼 Currently working at **MakeMyTrip**  
-- 💡 Interests: Problem Solving, Data Science, and Mobile App Development  
-- ⚡ Interested in building scalable systems and continuously learning new technologies  
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" height="40" alt="SQL"/>
+</p>
 
----
+**Backend & cloud**
 
-### 🛠️ Languages and Tools  
-<div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" width="45" height="45"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original.svg" width="45" height="45"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/django/django-plain-wordmark.svg" width="45" height="45"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/flask/flask-original-wordmark.svg" width="45" height="45"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-plain-wordmark.svg" width="45" height="45"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-plain-wordmark.svg" width="45" height="45"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" width="45" height="45"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original-wordmark.svg" width="45" height="45"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="45" height="45"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/apacheairflow/apacheairflow-original-wordmark.svg" width="45" height="45"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/apachekafka/apachekafka-original-wordmark.svg" width="45" height="45"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/apachespark/apachespark-original-wordmark.svg" width="45" height="45"/>
-  
-</div>
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="40" height="40" alt="Django"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="40" height="40" alt="FastAPI"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" width="40" height="40" alt="Flask"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="40" height="40" alt="MongoDB"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="40" height="40" alt="Docker"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40" alt="React"/>
+</p>
 
----
+**Data & streaming**
 
-### 📫 Connect with Me  
-<div id="badges">
-  <a href="https://www.linkedin.com/in/vikash-sunil-91174518b/">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://vikash-techie.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-100000?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.instagram.com/vikash_techie_01/?hl=en">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-  <a href="https://www.hackerrank.com/VikashTechie01">
-    <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white"/>
-  </a>
-  <a href="https://leetcode.com/Vikash_Techie/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black"/>
-  </a>
-</div>
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apacheairflow/apacheairflow-original.svg" width="40" height="40" alt="Airflow"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg" width="40" height="40" alt="Kafka"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachespark/apachespark-original.svg" width="40" height="40" alt="Spark"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="40" height="40" alt="Pandas"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="40" height="40" alt="Redis"/>
+</p>
+
+**GenAI & automation:** LangGraph · LLM integration · Selenium · Playwright
 
 ---
 
-<img src="https://komarev.com/ghpvc/?username=Vikash-techie&style=plastic&color=blue"/>
+### 🚀 Featured projects
+
+<!-- Add 3–4 of your best projects here once they're ready (the same ones as on your portfolio). Example:
+- **[Project name](https://github.com/Vikash-techie/repo-name)** – one line on what it does and the stack it uses.
+-->
+
+More on my [portfolio](https://vikashsunil.netlify.app/).
+
+---
+
+### 📫 Find me
+
+<p>
+  <a href="https://vikashsunil.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/vikashsunil/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:vikashsunil01@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://leetcode.com/Vikash_Techie/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+  <a href="https://www.hackerrank.com/VikashTechie01"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/></a>
+</p>
+
+<img src="https://komarev.com/ghpvc/?username=Vikash-techie&style=flat&color=blue" alt="Profile views"/>
